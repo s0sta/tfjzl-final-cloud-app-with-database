@@ -30,7 +30,11 @@ class CourseAdmin(admin.ModelAdmin):
 
 class QuestionAdmin(admin.ModelAdmin):
     inlines = [ChoiceInline]
-    list_display = ['content']
+    list_display = ['question_text', 'grade']
+
+    # Show the question text in the admin list
+    def question_text(self, obj):
+        return obj.content
 
 
 class LessonAdmin(admin.ModelAdmin):

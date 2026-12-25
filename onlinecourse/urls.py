@@ -23,6 +23,6 @@ urlpatterns = [
 
     # Route for the exam result view
     # ex: /onlinecourse/course/5/submission/7/result/
-    path('course/<int:course_id>/submission/<int:submission_id>/result/', views.show_exam_result, name="exam_result"),
+    path('course/<int:course_id>/submission/<int:submission_id>/result/', views.show_exam_result, name="show_exam_result"),
 
  ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
