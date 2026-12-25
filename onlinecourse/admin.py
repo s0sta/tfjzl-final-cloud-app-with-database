@@ -1,8 +1,8 @@
 from django.contrib import admin
-# <HINT> Import any new Models here
+# Import all models, including the new exam models
 from .models import Course, Lesson, Instructor, Learner, Question, Choice, Submission
 
-# <HINT> Register QuestionInline and ChoiceInline classes here
+# Inline classes: edit lessons, questions and choices on one page
 
 
 class LessonInline(admin.StackedInline):
@@ -37,7 +37,7 @@ class LessonAdmin(admin.ModelAdmin):
     list_display = ['title']
 
 
-# <HINT> Register Question and Choice models here
+# Register all models with the admin site
 
 admin.site.register(Course, CourseAdmin)
 admin.site.register(Lesson, LessonAdmin)
