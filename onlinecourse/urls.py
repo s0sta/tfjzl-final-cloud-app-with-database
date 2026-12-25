@@ -17,11 +17,11 @@ urlpatterns = [
     # ex: /enroll/5/
     path('<int:course_id>/enroll/', views.enroll, name='enroll'),
 
-    # <HINT> Create a route for submit view
+    # Route for the exam submit view
     # ex: /onlinecourse/5/submit/
     path('<int:course_id>/submit/', views.submit, name="submit"),
 
-    # <HINT> Create a route for show_exam_result view
+    # Route for the exam result view
     # ex: /onlinecourse/course/5/submission/7/result/
     path('course/<int:course_id>/submission/<int:submission_id>/result/', views.show_exam_result, name="exam_result"),
 
